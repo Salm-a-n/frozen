@@ -1,0 +1,363 @@
+[16-Dec-2025 16:58:40 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozen-creamery-backend/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php on line 5
+[16-Dec-2025 16:58:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozen-creamery-backend/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php on line 5
+[16-Dec-2025 16:59:14 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozen-creamery-backend/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php on line 5
+[16-Dec-2025 16:59:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozen-creamery-backend/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php on line 5
+[16-Dec-2025 16:59:18 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozen-creamery-backend/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php on line 5
+[16-Dec-2025 16:59:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozen-creamery-backend/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php on line 5
+[16-Dec-2025 16:59:24 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozen-creamery-backend/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php on line 5
+[16-Dec-2025 16:59:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozen-creamery-backend/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozen-creamery-backend/public/index.php on line 5
+[16-Dec-2025 17:00:52 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozen-admin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozen-admin/public/index.php on line 5
+[16-Dec-2025 17:00:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozen-admin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozen-admin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozen-admin/public/index.php on line 5
+[16-Dec-2025 17:03:13 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:03:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:03:22 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:03:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:10:26 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:10:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:10:32 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:10:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:12:19 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:12:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:12:24 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:12:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:20 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:21 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:22 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:23 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:23 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:18:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:19:30 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:19:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:21:12 UTC] PHP Warning:  require(/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 17:21:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/public/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/public/index.php on line 5
+[16-Dec-2025 12:25:33 America/Toronto] PHP Fatal error:  Uncaught ReflectionException: Class "view" does not exist in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1161
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1161): ReflectionClass->__construct()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#20 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#21 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#22 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [view] does not exist. in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1163
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#21 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 1163
+[16-Dec-2025 12:25:47 America/Toronto] PHP Fatal error:  Uncaught ReflectionException: Class "view" does not exist in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1161
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1161): ReflectionClass->__construct()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#20 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#21 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#22 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [view] does not exist. in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1163
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#21 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 1163
+[16-Dec-2025 12:25:50 America/Toronto] PHP Fatal error:  Uncaught ReflectionException: Class "view" does not exist in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1161
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1161): ReflectionClass->__construct()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#20 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#21 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#22 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [view] does not exist. in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1163
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#21 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 1163
+[16-Dec-2025 12:25:52 America/Toronto] PHP Fatal error:  Uncaught ReflectionException: Class "view" does not exist in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1161
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1161): ReflectionClass->__construct()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#20 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#21 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#22 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [view] does not exist. in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1163
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#21 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 1163
+[16-Dec-2025 12:26:20 America/Toronto] PHP Fatal error:  Uncaught ReflectionException: Class "view" does not exist in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1161
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1161): ReflectionClass->__construct()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#20 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#21 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#22 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [view] does not exist. in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php:1163
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#1 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#2 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#3 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#4 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#5 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Routing/RoutingServiceProvider.php(177): Illuminate\Container\Container->offsetGet()
+#6 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(1154): Illuminate\Routing\RoutingServiceProvider->Illuminate\Routing\{closure}()
+#7 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#8 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#9 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#10 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#11 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(138): Illuminate\Foundation\Application->make()
+#12 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php(851): app()
+#13 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(987): response()
+#14 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(839): Illuminate\Foundation\Exceptions\Handler->toIlluminateResponse()
+#15 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#16 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#17 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#18 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#19 /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#20 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#21 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 1163
+[16-Dec-2025 17:27:03 UTC] PHP Warning:  require_once(/home/n4788l4bko1c/public_html/frozenadmin/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/n4788l4bko1c/public_html/frozenadmin/vendor/autoload.php on line 20
+[16-Dec-2025 17:27:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/n4788l4bko1c/public_html/frozenadmin/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/n4788l4bko1c/public_html/frozenadmin/vendor/autoload.php:20
+Stack trace:
+#0 /home/n4788l4bko1c/public_html/frozenadmin/public/index.php(5): require()
+#1 {main}
+  thrown in /home/n4788l4bko1c/public_html/frozenadmin/vendor/autoload.php on line 20
+[24-Dec-2025 01:25:53 America/Toronto] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Http\Request" not found in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/AutheticateController.php on line 12
+[24-Dec-2025 01:26:11 America/Toronto] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Http\Request" not found in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/AutheticateController.php on line 12
+[24-Dec-2025 01:26:12 America/Toronto] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Http\Request" not found in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/AutheticateController.php on line 12
+[24-Dec-2025 01:27:52 America/Toronto] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Http\Request" not found in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/AutheticateController.php on line 12
+[24-Dec-2025 01:28:07 America/Toronto] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Http\Request" not found in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/AutheticateController.php on line 12
+[24-Dec-2025 01:28:23 America/Toronto] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Http\Request" not found in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/AutheticateController.php on line 12
+[24-Dec-2025 02:34:53 America/Toronto] PHP Fatal error:  Cannot redeclare App\Http\Controllers\RewardCodeController::getUserRewardsofetch() in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/RewardCodeController.php on line 370
+[24-Dec-2025 02:34:53 America/Toronto] PHP Fatal error:  Cannot redeclare App\Http\Controllers\RewardCodeController::getUserRewardsofetch() in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/RewardCodeController.php on line 370
+[24-Dec-2025 02:34:53 America/Toronto] PHP Fatal error:  Cannot redeclare App\Http\Controllers\RewardCodeController::getUserRewardsofetch() in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/RewardCodeController.php on line 370
+[24-Dec-2025 02:34:53 America/Toronto] PHP Fatal error:  Cannot redeclare App\Http\Controllers\RewardCodeController::getUserRewardsofetch() in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/RewardCodeController.php on line 370
+[20-Jan-2026 22:12:10 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/RewardCodeController.php on line 359
+[20-Jan-2026 22:12:11 America/Toronto] PHP Fatal error:  Cannot use empty array elements in arrays in /home/n4788l4bko1c/public_html/frozenadmin/app/Http/Controllers/RewardCodeController.php on line 359

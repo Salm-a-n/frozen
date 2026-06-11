@@ -1,0 +1,111 @@
+{
+    "hero": {
+        "backgroundImage": {
+            "src": "/assets/images/about/hero-bg.webp",
+            "alt": "About Hero Background"
+        },
+        "title": "Frozen Creamery N’ Garden",
+        "description": "A place where indulgence and balance share the same space handcrafted ice creams and farm-fresh salads made with love every day."
+    },
+    "timeline": {
+        "backgroundImage": {
+            "src": "/assets/images/about/full-bg.webp",
+            "alt": "Timeline Background"
+        },
+        "title": "Our Journey",
+        "items": [
+            {
+                "year": "2015",
+                "image": {
+                    "src": "/assets/images/about/timeline1.png",
+                    "alt": "Timeline 1"
+                },
+                "title": "Origins Across the World",
+                "description": "“Our story began across continents—in Dubai, Amsterdam, and England—where a chef discovered that food could be more than just a meal.”"
+            },
+            {
+                "year": "2017",
+                "image": {
+                    "src": "/assets/images/about/timeline2.png",
+                    "alt": "Timeline 2"
+                },
+                "title": "The Realization",
+                "description": "“Food can weave memories, spark smiles, and connect people in ways words never could.”"
+            },
+            {
+                "year": "2019",
+                "image": {
+                    "src": "/assets/images/about/timeline3.png",
+                    "alt": "Timeline 3"
+                },
+                "title": "The Pairing",
+                "description": "Two dishes remained timeless: the innocence of ice creams and the freshness of salads. In 2015, they finally came together."
+            },
+            {
+                "year": "2022",
+                "image": {
+                    "src": "/assets/images/about/timeline4.png",
+                    "alt": "Timeline 4"
+                },
+                "title": "The First Shop",
+                "description": "Many questioned the pairing, but laughter over melting cups and the clink of salad bowls proved balance and indulgence can live together."
+            },
+            {
+                "year": "2024",
+                "image": {
+                    "src": "/assets/images/about/timeline5.png",
+                    "alt": "Timeline 5"
+                },
+                "title": "Canada & Niagara",
+                "description": "“Life brought us to Canada. Niagara gave us new flavours, new friends, and the dream of Frozen Creamery N’ Garden.”"
+            },
+            {
+                "year": "2026",
+                "image": {
+                    "src": "/assets/images/about/timeline6.png",
+                    "alt": "Timeline 6"
+                },
+                "title": "Today’s Vision",
+                "description": "“More than a shop, it’s a place where cones hold memories, bowls spark fresh beginnings, and strangers leave as friends.”"
+            }
+        ]
+    },
+    "step_into_our_frozen_world": {
+        "title": "Step into Our Frozen World",
+        "description": "Our shop isn’t just a place to eat — it’s an experience. With interiors inspired by snow-covered landscapes, frosty designs, and warm corners, every visit feels like stepping into a magical frozen escape. From the first glance to the last bite, your senses are wrapped in a snowy celebration.",
+        "image": {
+            "src": "/assets/images/about/step-into-our-frozen-world.webp",
+            "alt": "Step into Our Frozen World"
+        },
+        "bg_gradient": "#65124333"
+    },
+    "our_values": {
+        "title": "Our Values",
+        "values": [
+            {
+                "id": 1,
+                "title": "Freshness First",
+                "description": "We source locally whenever possible, ensuring our ingredients are at their peak of flavor and nutrition. From farm to bowl, we prioritize freshness in every bite.",
+                "icon": "/assets/images/about/values/freshness-first.webp"
+            },
+            {
+                "id": 2,
+                "title": "Crafted with Care",
+                "description": "Our ice creams are made fresh daily in small batches, while our salads are thoughtfully composed to create perfect harmony in flavor, texture, and nutrition.",
+                "icon": "/assets/images/about/values/crafted-with-care.webp"
+            },
+            {
+                "id": 3,
+                "title": "Balance in Every Bite",
+                "description": "We believe in the power of balance – between indulgence and nourishment, tradition and innovation, simplicity and complexity in our food and in life.",
+                "icon": "/assets/images/about/values/balance-in-every-bite.webp"
+            },
+            {
+                "id": 4,
+                "title": "Community & Connection",
+                "description": "Our spaces are designed to bring people together, where strangers become friends over shared meals and meaningful conversations.",
+                "icon": "/assets/images/about/values/community-connection.webp"
+            }
+        ]
+    }
+}

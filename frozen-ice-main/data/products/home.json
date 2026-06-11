@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Homemade Blueberry Cheesecake",
+        "slug": "cheese-cake",
+        "description": "",
+        "image": {
+            "src": "/assets/images/hero/links/small-cake.webp",
+            "alt": "Cheese Cake"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Homemade Mango Ice Cream",
+        "slug": "ice-cream",
+        "description": "",
+        "image": {
+            "src": "/assets/images/hero/links/small-icecream.webp",
+            "alt": "Ice Cream"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Homemade Healthy Green Veg Salad",
+        "slug": "veg-salad",
+        "description": "",
+        "image": {
+            "src": "/assets/images/veg-salad/veg-icon.webp",
+            "alt": "Veg Salad"
+        }
+    }
+]

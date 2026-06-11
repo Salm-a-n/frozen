@@ -1,0 +1,392 @@
+{
+    "seo": {
+        "title": "Frozen Creamery N' Garden - Premium Frozen Desserts & Fresh Salads",
+        "description": "Discover our collection of frozen desserts, handmade ice creams, cheesecakes, and fresh garden salads. Crafted with love using only fresh fruits, premium dairy, and natural ingredients.",
+        "keywords": "frozen desserts, ice cream, cheesecake, garden salads, premium frozen treats, handmade desserts",
+        "og_title": "Frozen Creamery N' Garden",
+        "og_description": "Indulgence and balance sit side by side - discover our premium frozen desserts and fresh salads."
+    },
+    "base_styles": {
+        "bg_gradient": "--gradient-light-orange",
+        "button_color": "#3A2313",
+        "button_shadow": "#00000040",
+        "button_hover": "#50331a",
+        "button_size": "lg",
+        "accordion_bg": "--burnt-caramel",
+        "accordion_bg_active": "--peach-glaze",
+        "dessert_paradise_bg": "/assets/images/blue-berry/desert-para.webp",
+        "about_section_image": "/assets/images/garden-bowls.png"
+    },
+    "heros": [
+        {
+            "slug": "cheese-cake",
+            "title": "Frozen Creamery N' Garden",
+            "image": "/assets/images/hero/products/small-cake.webp",
+            "bg_gradient": "--gradient-light-orange",
+            "theme": {
+                "button_color": "#3A2313",
+                "button_hover": "#50331a",
+                "bg_gradient": "--gradient-light-orange",
+                "accordion_bg": "--burnt-caramel",
+                "accordion_bg_active": "--peach-glaze",
+                "dessert_paradise_bg": "/assets/images/blue-berry/desert-para.webp",
+                "about_section_image": "/assets/images/garden-bowls.png",
+                "text_heading_color": "#540704", 
+            "text_color": "#540704"  ,
+            "tagline_color": "#540704"
+            },
+            "content": {
+                "title": "“The Final Note of Delight”",
+                "description": "Discover our new collection of frozen solutions designed for the modern household and professional kitchen.",
+                "buttonLabel": "Order Now",
+                "buttonLink": "/menu",
+                "image": {
+                    "src": "/assets/images/banner-cake.webp",
+                    "alt": "Hero Product",
+                    "width": 500,
+                    "height": 500
+                },
+                "sub_image": {
+                    "src": "/assets/images/hero/fruits.webp",
+                    "alt": "Hero Sub Image",
+                    "width": 500,
+                    "height": 500
+                },
+                "floatImages": [
+                    "/assets/images/hero/grapes.webp",
+                    "/assets/images/hero/grape-2.webp",
+                    "/assets/images/hero/strawberry.webp"
+                ],
+                "tagline": "Crafted with love, using only fresh fruits, premium dairy, and natural ingredients.",
+                "tagline_img": {
+                    "src": "/assets/images/hero/products/tagline.webp",
+                    "alt": "Tagline",
+                    "width": 500,
+                    "height": 500
+                }
+            }
+        },
+        {
+            "slug": "ice-cream",
+            "title": "Homemade Mango Ice Cream",
+            "image": "/assets/images/hero/products/small-cake.webp",
+            "bg_gradient": "--gradient-golden-mango",
+            "theme": {
+                "button_color": "#F19803",
+                "button_hover": "#e68a00",
+                "bg_gradient": "--gradient-golden-mango",
+                "accordion_bg": "--gradient-golden-mango",
+                "accordion_bg_active": "--peach-glaze",
+                "dessert_paradise_bg": "/assets/images/mango/9eb9a6c27c755239003c3b94467611582160df62.webp",
+                "about_section_image": "/assets/images/mango/c6352e0df1c07c977b243e0e7dcdc8e35e2364b5.webp",
+                  "text_color": "#FFFFFF",
+            "text_heading_color": "#FFFFFF" ,
+            "tagline_color": "#000000"
+            },
+            "content": {
+                "title": "“Frozen Childhood in a Scoop”",
+                "description": "Our ice creams capture summer’s first bite and timeless sweetness made fresh daily with classic and surprising flavours that spread lasting joy.",
+                "buttonLabel": "Shop Now",
+                "buttonLink": "/menu",
+                "image": {
+                    "src": "/assets/images/mango/c554def8957526df9f5ac890a10f8059d245e04b.webp",
+                    "alt": "Hero Product",
+                    "width": 500,
+                    "height": 500
+                },
+                "sub_image": {
+                    "src": "/assets/images/mango/ef7fd3cedba2cafcce92d01ce1d17684d6ab9e4f.webp",
+                    "alt": "Hero Sub Image",
+                    "width": 500,
+                    "height": 500
+                },
+                "floatImages": [
+                    "/assets/images/mango/particles/114365601.webp",
+                    "/assets/images/mango/particles/360852469_11436565-1.webp",
+                    "/assets/images/mango/particles/360852469_11436565.webp",
+                    "/assets/images/mango/particles/mangoslice2.webp",
+                    "/assets/images/mango/particles/mangoslice3.webp"
+                ],
+                "tagline": "Crafted with love, using only fresh fruits, premium dairy, and natural ingredients.",
+                "tagline_img": {
+                    "src": "/assets/images/mango/mango1.webp",
+                    "alt": "Tagline",
+                    "width": 500,
+                    "height": 500
+                }
+            }
+        },
+        {
+            "slug": "veg-salad",
+            "title": "Homemade Healthy Green Veg Salad",
+            "image": "/assets/images/hero/products/small-cake.webp",
+            "bg_gradient": "--gradient-harvest-meadow",
+            "theme": {
+                "button_color": "#0F3408",
+                "button_hover": "#16510a",
+                "bg_gradient": "--gradient-harvest-meadow",
+                "accordion_bg": "--gradient-garden-glow",
+                "accordion_bg_active": "--frosted-white",
+                "dessert_paradise_bg": "/assets/images/veg-salad/704a6c539e893e0f2276e9c37eb7a1fd137288a6.webp",
+                "about_section_image": "/assets/images/veg-salad/bcac963392d08329ae6e32e96c938fda034ce73e.webp",
+             "text_color": "#1a3a0a",       
+            "text_heading_color": "#1a3a0a",
+            "tagline_color": "#8C770F"
+            },
+            "content": {
+                "title": "“Garden in Every Bite”",
+                "description": "OCrisp leaves, sun-kissed fruits, colours that speak of seasons, our salads are a reminder that freshness isn’t just tasted, it’s felt.",
+                "buttonLabel": "Shop Now",
+                "buttonLink": "/menu",
+                "image": {
+                    "src": "/assets/images/veg-salad/72f27a4e84604cddb01f5045481a5eb9d58202af.webp",
+                    "alt": "Hero Product",
+                    "width": 500,
+                    "height": 500
+                },
+                "sub_image": {
+                    "src": "/assets/images/veg-salad/62779f777b0d0fe914b40faeea5d1aa6c3463f80.webp",
+                    "alt": "Hero Sub Image",
+                    "width": 500,
+                    "height": 500
+                },
+                "floatImages": [
+                    "/assets/images/veg-salad/particles/79.webp",
+                    "/assets/images/veg-salad/particles/80.webp",
+                    "/assets/images/veg-salad/particles/81.webp",
+                    "/assets/images/veg-salad/particles/ccucub.webp",
+                    "/assets/images/veg-salad/particles/cucu-1.webp",
+                    "/assets/images/veg-salad/particles/cucu.webp"
+                ],
+                "tagline": "“Crafted with love, using only fresh fruits, premium dairy, and natural ingredients.”",
+                "tagline_img": {
+                    "src": "/assets/images/veg-salad/2bfe4c2b2234c098cb7f01d2818ca52cb4b95b6f.webp",
+                    "alt": "Tagline",
+                    "width": 500,
+                    "height": 500
+                }
+            }
+        }
+    ],
+    "hero": {
+        "slug": "cheese-cake",
+        "title": "Frozen Creamery N' Garden",
+        "image": "/assets/images/hero/products/small-cake.webp",
+        "bg_gradient": "--gradient-light-orange",
+        "content": {
+            "title": "The Final Note of Delight",
+            "description": "Discover our new collection of frozen solutions designed for the modern household and professional kitchen.",
+            "buttonLabel": "Order Now",
+            "buttonLink": "/menu",
+            "image": {
+                "src": "/assets/images/banner-cake.webp",
+                "alt": "Hero Product",
+                "width": 500,
+                "height": 500
+            },
+            "sub_image": {
+                "src": "/assets/images/hero/fruits.webp",
+                "alt": "Hero Sub Image",
+                "width": 500,
+                "height": 500
+            },
+            "floatImages": [
+                "/assets/images/hero/grapes.webp",
+                "/assets/images/hero/grape-2.webp",
+                "/assets/images/hero/strawberry.webp"
+            ],
+            "tagline": "Crafted with love, using only fresh fruits, premium dairy, and natural ingredients.",
+            "tagline_img": {
+                "src": "/assets/images/hero/products/tagline.webp",
+                "alt": "Tagline",
+                "width": 500,
+                "height": 500
+            }
+        }
+    },
+    "about_us": {
+        "title": "About us",
+        "heading": "What happens when timeless cones meet garden bowls?",
+        "description": "At Frozen Creamery N' Garden, indulgence and balance sit side by side, creating a story you didn't know you were craving!",
+        "body": "Some stories start in one place. Ours began across continents, in the busy and bustling kitchens of Dubai, the cobblestone streets of Amsterdam, and the food halls of England. ",
+        "button": {
+            "label": "Explore More",
+            "link": "/about-us"
+        },
+        "image": {
+            "src": "/assets/images/garden-bowls.png",
+            "alt": "",
+            "width": 500,
+            "height": 500
+        },
+        "bg_gradient": "--gradient-warm-bronze",
+        "bg_image": "/assets/images/blue-berry/about-bg.webp"
+    },
+    "favorite_treats": {
+        "title": "\"Pick Your Favorite Treat\"",
+        "description": "From scoops to bowls to slices every product is crafted fresh, every day.\"",
+        "image": {
+            "src": "/assets/images/logo.png",
+            "alt": "Logo"
+        },
+        "bg_gradient": "--gradient-light-orange",
+        "bg_gradient_active": "--peach-glaze",
+        "card_bg": "#F1B68E",
+        "products": [
+            {
+                "id": 1,
+                "title": "Homemade Mango Icecream",
+                "description": "From scoops to bowls to slices every product is crafted fresh, every day.”",
+                "image": {
+                    "src": "/assets/images/hero/products/small-icecream.webp",
+                    "alt": "Frozen Vegetables",
+                    "width": 500,
+                    "height": 500
+                },
+                "button": {
+                    "label": "Order now",
+                    "link": "/shop"
+                },
+                "particles": [
+                    "/assets/images/mango/particles/mangoslice2.webp",
+                    "/assets/images/mango/mango1.webp",
+                    "/assets/images/mango/particles/mangoslice3.webp"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Homemade Blueberry Cheesecake.",
+                "description": "From scoops to bowls to slices every product is crafted fresh, every day.”",
+                "image": {
+                    "src": "/assets/images/hero/products/small-cake.webp",
+                    "alt": "Frozen Vegetables",
+                    "width": 500,
+                    "height": 500
+                },
+                "button": {
+                    "label": "Order now",
+                    "link": "/shop"
+                },
+                "particles": [
+                    "/assets/images/hero/grapes.webp",
+                    "/assets/images/hero/grape-2.webp",
+                    "/assets/images/hero/strawberry.webp"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Homemade Healthy Green Veg Salad",
+                "description": "Frozen vegetables are a great way to add fresh vegetables to your diet.",
+                "image": {
+                    "src": "/assets/images/hero/products/small-veg-salad.webp",
+                    "alt": "Frozen Vegetables",
+                    "width": 500,
+                    "height": 500
+                },
+                "button": {
+                    "label": "Order now",
+                    "link": "/shop"
+                },
+                "particles": [
+                    "/assets/images/veg-salad/particles/79.webp",
+                    "/assets/images/veg-salad/particles/80.webp",
+                    "/assets/images/veg-salad/particles/ccucub.webp"
+                ]
+            }
+        ]
+    },
+    "dessert_paradise": {
+        "gradients": {
+            "from": "linear-gradient(180deg, rgba(226, 144, 32, 0.8) 0%, rgba(248, 202, 74, 0.6) 100%)",
+            "to": "linear-gradient(180deg, rgba(248, 202, 74, 0.9) 0%, rgba(226, 144, 32, 0.4) 100%)"
+        },
+        "title": "\"Indulge in the Ultimate Dessert Paradise\"",
+        "description": "Handcrafted frozen desserts that blend luxury, love & unforgettable taste.",
+        "bg_gradient": "--gradient-golden",
+        "button": {
+            "label": "Order now",
+            "link": "/shop"
+        },
+        "image": {
+            "src": "/assets/images/blue-berry/desert-para.webp",
+            "alt": "Hero Product",
+            "width": 500,
+            "height": 500
+        }
+    },
+    "flavors_feelings": {
+        "title": "From Our Journal of Flavors & Feelings",
+        "description": "A space where stories are stirred, thoughts are blended, and inspirations are served fresh just like everything we create.",
+        "bg_gradient": "--gradient-light-orange",
+        "accordion_bg": "--burnt-caramel",
+        "accordion_bg_active": "--peach-glaze",
+        "accordion": [
+            {
+                "id": 1,
+                "title": "A Taste of Happiness",
+                "description": "Our desserts are more than just the end of a meal they’re the beginning of a smile. Each creation combines rich textures, natural flavors, and a dash of creativity from our kitchen.From fruit-topped delights to creamy layered indulgences, we craft every dessert to bring a moment of joy. Because we believe sweetness isn’t just tasted it’s felt, shared, and remembered.",
+                "image": {
+                "src": "/assets/images/flavors-feelings/expand-card-dessert.webp",                    "alt": "Frozen Vegetables",
+                    "width": 500,
+                    "height": 500
+                },
+                "button": {
+                    "label": "Read More",
+                    "link": "/blog/frozen-vegetables"
+                }
+            },
+            {
+                "id": 2,
+                "title": "Scoop of Nature",
+                "description": "At Frozen Creamery N’ Garden, we believe ice cream should taste like happiness not chemicals. Every scoop is handcrafted using natural fruits, pure milk, and just the right touch of sweetness.From the tang of strawberries to the calm of creamy vanilla, our ice creams are made daily in small batches no artificial flavors, no preservatives, just nature’s best ingredients blending into a refreshing experience.",
+                "image": {
+                    "src": "/assets/images/flavors-feelings/expand-card-icecream.webp",
+                    "alt": "Frozen Vegetables",
+                    "width": 500,
+                    "height": 500
+                },
+                "button": {
+                    "label": "Read More",
+                    "link": "/blog/frozen-vegetables"
+                }
+            },
+            {
+                "id": 3,
+                "title": "Freshness in Every Bowl",
+                "description": "Every bowl of salad is a blend of freshness, color, and crunch. We handpick locally grown vegetables from crisp lettuce to juicy tomatoes ensuring each bite bursts with goodness.Our salads aren’t just food; they’re a reminder that simple ingredients make life vibrant. Whether it’s a mid-day refresh or dinner side, our salads balance taste and health made with care, served with heart.",
+                "image": {
+                     "src": "/assets/images/flavors-feelings/expand-card-salad.webp",
+                    "alt": "Frozen Vegetables",
+                    "width": 500,
+                    "height": 500
+                },
+                "button": {
+                    "label": "Read More",
+                    "link": "/blog/frozen-vegetables"
+                }
+            }
+        ]
+    },
+    "earn_rewards": {
+        "pre_title": "Experience the Magic",
+        "title": "\"Make Your Dream Fruit Salad & Earn Rewards!\"",
+        "subtitle": "Join our fun fruit salad game mix, match, and taste victory with exciting rewards!",
+        "description": "Get ready for a fun and frosty challenge! In our Play & Win section, you'll create your own fruit salad by choosing ingredients in an interactive mini-game",
+        "bg_gradient": "--gradient-golden",
+        "image": {
+            "src": "/assets/images/special-offer.webp",
+            "alt": "Frozen Vegetables",
+            "width": 500,
+            "height": 500
+        },
+        "button": {
+            "label": "Play & Win",
+            "link": "/rewards"
+        },
+        "particles": [
+            "/assets/images/particles/coin-1.webp",
+            "/assets/images/particles/coin-2.webp",
+            "/assets/images/particles/coin-3.webp"
+        ]
+    }
+}
